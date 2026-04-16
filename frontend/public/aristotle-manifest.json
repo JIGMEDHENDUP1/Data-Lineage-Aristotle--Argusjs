@@ -1,0 +1,14 @@
+{
+  "name": "Data Lineage Explorer",
+  "description": "Visualise and explore dataset and distribution lineage, inspect metadata, column lineage, and analyse downstream impact within the Aristotle Metadata Registry.",
+  "manifest_version": "v1.0",
+  "image": "https://aristotle-metadata-enterprises.github.io/visualisation-app/image.png",
+  "publisher": "Data Lineage App",
+  "publisher_email": "",
+  "contributor": "",
+  "code_source": "",
+  "scope": "metadata:read metadata:write graphql:read search:read",
+  "scope_rational": "Read access is required to browse datasets, distributions, data elements, and the full ISO/IEC 11179 semantic chain used by the lineage graph. Write access enables editing lineage relationships (provenance, distribution provenance, column-level paths) back into the registry. GraphQL and search access support entity lookup and advanced metadata queries.",
+  "help_link": "https://github.com/",
+  "width": "full"
+}
